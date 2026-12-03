@@ -1,4 +1,5 @@
 from collections import deque
+
 # 동, 서, 북, 남
 dx = [0, 0, -1, 1]
 dy = [1, -1, 0, 0]
