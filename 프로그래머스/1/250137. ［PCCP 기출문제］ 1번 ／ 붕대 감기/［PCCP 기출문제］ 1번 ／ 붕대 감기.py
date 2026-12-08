@@ -1,5 +1,6 @@
 def solution(bandage, health, attacks):
     answer = 0
+    
     # 게임 마지막 시간 
     last_Time = attacks[-1][0]
     # 최대 체력
