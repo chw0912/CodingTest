@@ -9,7 +9,7 @@ public class Main {
     static BufferedReader br = new BufferedReader(new InputStreamReader(in));
     static BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(out));
     static StringTokenizer st;
-    static int N, K;
+    static int N, K; // N,K
     static int answer;
 
     public static void main(String[] args) throws IOException {
