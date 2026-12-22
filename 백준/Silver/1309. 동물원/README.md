@@ -1,20 +1,24 @@
 # [Silver I] 동물원 - 1309 
 
-[문제 링크](https://www.acmicpc.net/problem/1309) 
+[문제 링크](https://acmicpc.net/problem/1309) 
 
 ### 성능 요약
 
-메모리: 121980 KB, 시간: 132 ms
+메모리: 121980 KB, 시간: 132 ms, 언어: PyPy3
 
 ### 분류
 
 다이나믹 프로그래밍
 
+### 제출 일자
+
+2023년 07월 15일 16:05:56
+
 ### 문제 설명
 
 <p>어떤 동물원에 가로로 두칸 세로로 N칸인 아래와 같은 우리가 있다.</p>
 
-<p><img alt="" src="https://www.acmicpc.net/upload/201004/dnfl.JPG" style="height:223px; width:224px"></p>
+<p><img alt="" src="https://acmicpc.net/upload/201004/dnfl.JPG" style="height:223px; width:224px"></p>
 
 <p>이 동물원에는 사자들이 살고 있는데 사자들을 우리에 가둘 때, 가로로도 세로로도 붙어 있게 배치할 수는 없다. 이 동물원 조련사는 사자들의 배치 문제 때문에 골머리를 앓고 있다.</p>
 
